@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Janavaani
+- Keep civic destination mapping and request classification in a pure shared module so routing rules can be tested independently of the screen.

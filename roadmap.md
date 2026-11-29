@@ -1,0 +1,3 @@
+- [x] Build bilingual voice/text civic reporting, classification, location summary, and official action card.
+- [x] Add official reporting and scheme links with mobile-first, accessible presentation.
+- [x] Add routing tests and verify the live preview, metadata, and app checks.
